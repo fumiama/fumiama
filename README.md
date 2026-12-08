@@ -6,11 +6,11 @@
 </div>
 
 
-<img align='right' src='https://counter.seku.su/c302?' height='980px'>
+<img align='right' src='https://counter.fumiama.top/c302?' height='980px'>
 
 <p align="center">
   <br/><br/>
-  <img src='https://counter.seku.su/cmoe?name=fumiama&theme=r34' width="400px">
+  <img src='https://counter.fumiama.top/cmoe?name=fumiama&theme=r34' width="400px">
   <img src="./stats.svg" width="400px"/>
   <img width="400px" src="./github-metrics.svg" />
 </p>

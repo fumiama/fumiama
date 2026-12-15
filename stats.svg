@@ -9,7 +9,7 @@
         aria-labelledby="descId"
       >
         <title id="titleId">fumiama&#39;s GitHub Stats, Rank: A+</title>
-        <desc id="descId">Total Stars Earned: 6239, Total Commits  (last year) : 397, Total PRs: 396, Total Issues: 45, Contributed to (last year): 20</desc>
+        <desc id="descId">Total Stars Earned: 6238, Total Commits  (last year) : 397, Total PRs: 396, Total Issues: 45, Contributed to (last year): 20</desc>
         <style>
           .header {
             font: 600 18px 'Segoe UI', Ubuntu, Sans-Serif;
@@ -73,7 +73,7 @@
         stroke-dashoffset: 251.32741228718345;
       }
       to {
-        stroke-dashoffset: 21.1032202657878;
+        stroke-dashoffset: 21.103326189814354;
       }
     }
   

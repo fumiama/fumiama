@@ -6,7 +6,7 @@
 </div>
 
 
-<img align='right' src='https://counter.fumiama.top/c302?' height='980px'>
+<img align='right' src='https://counter.fumiama.top/c302' height='980px'>
 
 <p align="center">
   <br/><br/>
